@@ -15,7 +15,7 @@ const (
 )
 
 // Hello returns a greeting message for the given name.
-func Hello(name string, language string) string {
+func Hello(name, language string) string {
 	if name == "" {
 		name = "World"
 	}
